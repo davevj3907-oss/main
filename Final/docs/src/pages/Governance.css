@@ -1,0 +1,73 @@
+.policies-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.policy-card {
+  max-width: 800px;
+}
+
+.policy-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.version-badge {
+  background-color: var(--bg-surface);
+  color: var(--text-muted);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.policy-content {
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background-color: var(--bg-dark);
+  border-radius: var(--radius-sm);
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-badge.open { background: rgba(239, 68, 68, 0.2); color: #EF4444; }
+.status-badge.in-progress { background: rgba(245, 158, 11, 0.2); color: #F59E0B; }
+.status-badge.resolved, .status-badge.closed { background: rgba(16, 185, 129, 0.2); color: #10B981; }
+
+.severity-badge {
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.severity-badge.critical { color: #EF4444; }
+.severity-badge.high { color: #F97316; }
+.severity-badge.medium { color: #F59E0B; }
+.severity-badge.low { color: #3B82F6; }
+
+.issue-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  max-width: 300px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.row-overdue {
+  background-color: rgba(239, 68, 68, 0.05);
+}
+
+.row-overdue td {
+  border-bottom: 1px solid rgba(239, 68, 68, 0.2);
+}

@@ -1,0 +1,126 @@
+.challenges-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.challenge-card {
+  background-color: var(--bg-panel);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.challenge-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.difficulty {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge-easy { background: rgba(16, 185, 129, 0.2); color: #10B981; }
+.badge-medium { background: rgba(245, 158, 11, 0.2); color: #F59E0B; }
+.badge-hard { background: rgba(239, 68, 68, 0.2); color: #EF4444; }
+
+.xp-badge {
+  color: #3b82f6;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.challenge-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.desc {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  flex: 1;
+  margin-bottom: 1.5rem;
+}
+
+.challenge-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.deadline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.icon-gold {
+  color: #fbbf24;
+  margin-right: 8px;
+}
+
+.leaderboard-list {
+  list-style: none;
+  margin-top: 1.5rem;
+}
+
+.leader-item {
+  display: flex;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.leader-item:last-child {
+  border-bottom: none;
+}
+
+.current-user {
+  background-color: rgba(16, 185, 129, 0.05);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.rank {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-muted);
+  width: 30px;
+}
+
+.user-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.user-details .name {
+  font-weight: 600;
+}
+
+.user-details .dept {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.xp {
+  font-weight: 700;
+  color: var(--primary);
+}
